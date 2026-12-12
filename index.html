@@ -165,10 +165,13 @@ nav div a:hover{color:var(--ink)}
 .pjc p{margin:0}
 .pjc div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 @media(max-width:760px){.pj{grid-template-columns:1fr}}
-.pjc.cta{text-decoration:none;border-style:dashed;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
-.pjc.cta:hover{border-color:var(--acc);transform:translateY(-2px)}
+.pjc.cta{text-decoration:none;background:var(--acc);border-color:var(--acc);color:var(--on);display:flex;flex-direction:column;transition:transform .2s,opacity .2s}
+.pjc.cta:hover{transform:translateY(-2px);opacity:.95}
+.pjc.cta span,.pjc.cta h3,.pjc.cta p{color:var(--on)}
+.pjc.cta>span{opacity:.75}
+.pjc.cta p{opacity:.9}
 .pjc.cta div{margin-top:auto}
-.tag.cta-b{color:var(--acc);border-color:var(--acc)}
+.tag.cta-b{background:var(--on);color:var(--acc);border-color:var(--on);font-weight:500;padding:8px 16px}
 </style>
 <section class="sec" id="build" style="padding-top:0">
 <div class="wrap">
