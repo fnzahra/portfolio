@@ -261,8 +261,8 @@ nav div a:hover{color:var(--ink)}
 #contact .lab{color:var(--on);opacity:.75}
 
 .cl{display:flex;flex-wrap:wrap;gap:10px}
-.cl a{text-decoration:none;border:.5px solid color-mix(in srgb,var(--on) 45%,transparent);padding:12px 20px;border-radius:999px;font-size:15px;min-height:44px;display:inline-flex;align-items:center;transition:background .2s,color .2s}
-.cl a:hover{background:var(--on);color:var(--acc)}
+.cl a,.cl button{text-decoration:none;font:inherit;color:inherit;background:none;cursor:pointer;border:.5px solid color-mix(in srgb,var(--on) 45%,transparent);padding:12px 20px;border-radius:999px;font-size:15px;min-height:44px;display:inline-flex;align-items:center;transition:background .2s,color .2s}
+.cl a:hover,.cl button:hover{background:var(--on);color:var(--acc)}
 .ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:72px;padding-top:20px;border-top:.5px solid color-mix(in srgb,var(--on) 30%,transparent);font-size:13px;opacity:.8}
 </style>
 <footer id="contact">
@@ -271,6 +271,7 @@ nav div a:hover{color:var(--ink)}
 <h2>Let's talk.</h2>
 <div class="cl">
 <a href="mailto:fatimatuznzahra@gmail.com">fatimatuznzahra@gmail.com</a>
+<button type="button" id="cp">Copy email</button>
 <a href="https://wa.me/6287817828280" target="_blank" rel="noopener">WhatsApp</a>
 <a href="https://www.linkedin.com/in/fatimatuznzahra/" target="_blank" rel="noopener">LinkedIn</a>
 <a href="https://fnzahra.medium.com" target="_blank" rel="noopener">Medium</a>
@@ -368,6 +369,7 @@ $('#mr').addEventListener('click',()=>{full=!full;render();if(!full)$('#proof').
 addEventListener('resize',()=>render());render();
 const tr=v=>v;
 
+$('#cp').addEventListener('click',async()=>{const b=$('#cp');try{await navigator.clipboard.writeText('fatimatuznzahra@gmail.com');b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy email',2000)}catch{location.href='mailto:fatimatuznzahra@gmail.com'}});
 const close=()=>lb.classList.remove('on');
 $('#cx').addEventListener('click',close);const step=d=>{const i=vis.indexOf(cur);show(vis[(i+d+vis.length)%vis.length]??cur+d)};$('#nx').addEventListener('click',()=>step(1));$('#pv').addEventListener('click',()=>step(-1));
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
