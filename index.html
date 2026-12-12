@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fatimatuz Zahra, IT Business Analyst</title>
+<meta name="description" content="Fatimatuz Zahra, IT Business Analyst. ERP implementation, system analysis, UAT and QA.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FAF7F2,#1A1512);--card:light-dark(#FFFFFF,#231C18);--cream:light-dark(#F1EAE0,#2C231E);--line:light-dark(#E6DDD1,#3A2F28);--ink:light-dark(#3E2C23,#F3EBE1);--body:light-dark(#4A3F38,#D9CEC2);--mute:light-dark(#7A6A5E,#A8998C);--acc:light-dark(#6B4A3A,#D9B89A);--on:light-dark(#FFFFFF,#1A1512)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{overflow-x:clip}body{margin:0;background:var(--bg);color:var(--body);font:16px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{color:var(--ink);font-weight:500;margin:0;letter-spacing:-.04em;line-height:1.02}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.lab{font-size:14px;color:var(--mute)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:.5px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{color:var(--ink);font-weight:600;letter-spacing:-.02em}nav b em{font-style:normal;color:var(--acc)}
+nav div{display:flex;gap:clamp(14px,3vw,28px);font-size:14px}
+nav div a{text-decoration:none;color:var(--mute);transition:color .2s}
+nav div a:hover{color:var(--ink)}
+@media(max-width:560px){nav div a[href="#organization"],nav div a[href="#story"],nav div a[href="#build"]{display:none}}
+</style>
+<nav><div class="wrap"><b>Fatimatuz <em>Zahra</em></b><div><a href="#work">Work</a><a href="#organization">Org</a><a href="#story">Timeline</a><a href="#build">Build</a><a href="#proof">Certificates</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{padding:clamp(40px,7vw,88px) 0 clamp(40px,6vw,64px)}
+.who{display:flex;align-items:center;gap:14px;margin-bottom:clamp(24px,4vw,40px)}
+.who img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 30%}
+.who b{display:block;color:var(--ink);font-weight:500;font-size:16px}
+.who span{font-size:14px;color:var(--mute)}
+.hero h1{font-size:clamp(56px,12vw,176px);letter-spacing:-.065em;line-height:.9}
+.hero h1 span{color:var(--acc)}
+.sub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,4vw,48px);align-items:start;margin-top:clamp(24px,4vw,40px)}
+.slg{margin:0;font-size:clamp(24px,3vw,36px);font-weight:500;color:var(--ink);letter-spacing:-.04em;line-height:1.1}
+.hero p.role{margin:0;font-size:clamp(17px,1.7vw,20px);color:var(--body);max-width:46ch}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:.5px solid var(--line);margin-top:clamp(40px,6vw,64px)}
+.stats div{padding:20px 16px 0 0}
+.stats b{display:block;font-size:clamp(36px,4.6vw,60px);font-weight:500;color:var(--ink);letter-spacing:-.05em;line-height:1;white-space:nowrap}
+.stats span{display:block;margin-top:8px;font-size:14px;color:var(--mute)}
+@media(max-width:760px){.sub{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+</style>
+<header class="hero">
+<div class="wrap">
+<div class="who rv"><img src="img/me.jpg" alt="Portrait of Fatimatuz Zahra" width="72" height="72"><div><b>IT Business Analyst</b><span>ERP, System Analysis, QA</span></div></div>
+<h1 class="rv">Fatimatuz <span>Zahra</span></h1>
+<div class="sub rv"><p class="slg">Take Ctrl. Do IT.</p><p class="role">I bridge business and development. Clients explain how they work, I make sure the system does exactly that.</p></div>
+<div class="stats" id="stats"></div>
+</div>
+</header>
+
+<style>
+.mq{border-block:.5px solid var(--line);overflow:hidden;padding:18px 0;background:var(--cream)}
+.mq div{display:flex;gap:44px;width:max-content;animation:mq 38s linear infinite}
+.mq span{font-size:clamp(20px,2.6vw,30px);color:var(--ink);letter-spacing:-.03em;white-space:nowrap;display:flex;gap:44px;align-items:center}
+.mq span::after{content:"/";color:var(--mute)}
+.mq:hover div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-label="Skills"><div id="mq"></div></div>
+
+<style>
+.sec{padding:clamp(64px,9vw,120px) 0}
+.sec h2{font-size:clamp(44px,7vw,96px);letter-spacing:-.06em;margin:14px 0 clamp(28px,4vw,48px)}
+.rows{border-top:.5px solid var(--line)}
+.row{border-bottom:.5px solid var(--line)}.row .top{cursor:pointer}
+.row .top{display:grid;grid-template-columns:110px minmax(0,1.4fr) minmax(0,1fr) 28px;gap:16px;align-items:center;padding:22px 0;transition:padding .35s cubic-bezier(.2,.7,.2,1)}
+.row:hover .top{padding-left:10px}
+.row.org ul{padding:0}
+.row .yr{font-size:14px;color:var(--mute)}
+.row h3{font-size:clamp(22px,2.8vw,36px);letter-spacing:-.04em}
+.row .org{font-size:15px;color:var(--mute)}
+.row .pl{width:28px;height:28px;border-radius:50%;border:.5px solid var(--line);position:relative;transition:transform .35s,background .2s}
+.row .pl::before,.row .pl::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%)}
+.row .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.row.open .pl{transform:rotate(45deg);background:var(--cream)}
+.row .bd{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.row.open .bd{grid-template-rows:1fr}
+.row .bd>div{overflow:hidden}
+.row ul{margin:0;padding:0 0 26px 126px;list-style:none;display:grid;gap:10px;max-width:760px}
+.row li{display:flex;gap:12px;color:var(--body)}
+
+.kg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:.5px solid var(--line);border-radius:14px;overflow:hidden;margin:0 0 20px 126px}
+.kg div{background:var(--bg);padding:16px}
+.kg b{display:block;font-size:clamp(26px,3vw,40px);font-weight:500;letter-spacing:-.05em;line-height:1;color:var(--ink)}
+.kg span{display:block;margin-top:6px;font-size:13px;color:var(--mute);line-height:1.35}
+@media(max-width:760px){.kg{grid-template-columns:repeat(2,minmax(0,1fr));margin-left:0}}
+.pj2{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;margin:0 0 16px 126px}
+.pj2 span{font-size:13px;color:var(--mute)}
+.pj2 b{font-weight:500;color:var(--ink);font-size:15px}
+@media(max-width:760px){.pj2{margin-left:0}}
+.row .tags{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 26px 126px}
+.tag{font-size:12px;background:var(--cream);color:var(--acc);padding:4px 10px;border-radius:999px}
+.row .th{display:none}
+.peek{position:fixed;left:0;top:0;width:300px;aspect-ratio:1.41;border-radius:14px;overflow:hidden;pointer-events:none;z-index:30;opacity:0;transform:translate(-50%,-50%) scale(.85) rotate(-3deg);transition:opacity .25s,transform .35s cubic-bezier(.2,.7,.2,1);box-shadow:0 20px 50px rgba(62,44,35,.18)}
+.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}
+.peek img{width:100%;height:100%;object-fit:cover;display:block}
+@media(hover:none),(max-width:760px){.peek{display:none}.row .th{display:block;width:calc(100% - 0px);border-radius:12px;margin:0 0 20px;max-height:220px;object-fit:cover}}
+@media(max-width:760px){.row .top{grid-template-columns:minmax(0,1fr) 28px;row-gap:2px}.row .yr{grid-column:1;order:-1}.row .org{grid-column:1}.row .pl{grid-row:1/4;grid-column:2}.row ul,.row .tags{padding-left:0}}
+</style>
+<section class="sec" id="work">
+<div class="wrap">
+<div class="lab rv">Experience</div>
+<h2 class="rv">Work</h2>
+<div class="rows" id="rows"></div>
+</div>
+</section>
+<div class="peek" id="peek"><img alt=""></div>
+
+<style>
+.og{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.ph{border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:var(--cream);border:.5px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--mute);font-size:14px;padding:24px;position:relative}
+.ph b{display:block;color:var(--ink);font-size:clamp(28px,4vw,48px);font-weight:500;letter-spacing:-.05em;margin-bottom:6px}
+.ph small{position:absolute;bottom:12px;left:0;right:0;font-size:13px}
+.tl{display:grid;gap:0;border-top:.5px solid var(--line)}
+.st{padding:20px 0;border-bottom:.5px solid var(--line)}
+
+.st span{font-size:13px;color:var(--mute)}
+.st h3{font-size:clamp(24px,3vw,34px);letter-spacing:-.04em;margin:4px 0 6px}
+.st p{margin:0;max-width:46ch}
+.cmt{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.cmt li{font-size:13px;background:var(--cream);color:var(--acc);padding:4px 10px;border-radius:999px}
+.cm-h{font-size:20px;margin:40px 0 12px;letter-spacing:-.03em}
+.op{margin:0;border-radius:20px;overflow:hidden;position:relative}
+.op img{display:block;width:100%;height:auto;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.op:hover img{transform:scale(1.03)}
+.op figcaption{position:absolute;left:12px;bottom:12px;background:var(--card);color:var(--ink);font-size:13px;padding:6px 12px;border-radius:999px}
+.op b{font-weight:600}
+.hc{margin-top:20px;display:block;border-radius:14px;overflow:hidden;border:.5px solid var(--line);cursor:zoom-in;padding:0;background:none;width:100%}
+.hc img{display:block;width:100%;aspect-ratio:1.41;object-fit:cover}
+@media(max-width:760px){.og{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="organization" style="padding-top:0">
+<div class="wrap">
+<div class="lab rv">Organization</div>
+<div class="rows rv" style="margin-top:16px">
+<div class="row org" tabindex="0" role="button" aria-expanded="false"><div class="top"><span class="yr">2023 to 2025</span><h3>UKM Astanawidya</h3><span class="org">3 roles, 10 committees</span><span class="pl" aria-hidden="true"></span></div>
+<div class="bd"><div><div class="og" style="padding:8px 0 32px">
+<div><p style="margin:0 0 16px"><a href="https://www.instagram.com/ukmastanawidya/" target="_blank" rel="noopener" style="color:var(--acc)">@ukmastanawidya</a>, Universitas Jember</p><figure class="op"><img src="img/org.jpg" alt="UKM Astanawidya members and staff, 2025" loading="lazy" width="1400" height="1055"><figcaption><b>55 + 30</b> members and staff led in 2025</figcaption></figure><button class="hc" data-k="3" aria-label="Open Head of Astanawidya certificate"><img src="img/head.jpg" alt="Head of Astanawidya certificate" loading="lazy"></button></div>
+<div><div class="tl" id="org"></div><h3 class="cm-h">Other committees</h3><div class="list" id="cm"></div></div>
+</div></div></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.pj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pjc{background:var(--card);border:.5px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:10px;align-content:start;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.pjc:hover{transform:translateY(-4px)}
+.pjc span{font-size:13px;color:var(--mute)}
+.pjc h3{font-size:clamp(24px,2.6vw,32px);letter-spacing:-.04em}
+.pjc p{margin:0}
+.pjc div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+@media(max-width:760px){.pj{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="build" style="padding-top:0">
+<div class="wrap">
+<div class="lab rv">Side projects</div>
+<h2 class="rv">Build</h2>
+<div class="pj" id="pj"></div>
+</div>
+</section>
+
+<style>
+.tyr .ty{display:block}
+.tyr .ty ul{padding-left:126px}
+@media(max-width:760px){.tyr .ty ul{padding-left:0}}
+.ty{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(16px,4vw,48px);border-top:.5px solid var(--line);padding:28px 0}
+.ty>b{font-size:clamp(56px,9vw,128px);font-weight:500;letter-spacing:-.07em;line-height:.85;color:var(--ink);align-self:start;position:sticky;top:84px}
+.ty ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.ty li{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:12px 0;border-bottom:.5px solid var(--line)}
+.ty li:last-child{border-bottom:0}
+.ty li p{margin:0;color:var(--ink)}
+.ty li small{display:block;color:var(--mute);font-size:13px}
+.lk{flex:none;font-size:13px;color:var(--acc);text-underline-offset:3px}
+.lk:hover{color:var(--ink)}
+@media(max-width:760px){.ty{grid-template-columns:1fr}.ty>b{position:static;font-size:64px}}
+</style>
+<section class="sec" id="story" style="padding-top:0">
+<div class="wrap">
+<h2 class="rv">Timeline</h2>
+<div id="tl"></div>
+</div>
+</section>
+
+<style>
+#proof{background:var(--cream);border-block:.5px solid var(--line)}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.more{display:flex;justify-content:center;margin-top:28px}
+.more button{font:500 15px "Inter Tight",sans-serif;height:48px;padding:0 24px;border-radius:999px;border:.5px solid var(--ink);background:none;color:var(--ink);cursor:pointer;transition:background .2s,color .2s}
+.more button:hover{background:var(--ink);color:var(--bg)}
+.card.cut{display:none}
+.cred{text-decoration:none;display:flex;flex-direction:column}
+.cred .tx{display:flex;flex-direction:column;justify-content:flex-end;gap:8px;aspect-ratio:1.41;padding:20px;background:var(--cream);color:var(--ink);font-size:clamp(18px,1.6vw,22px);font-weight:500;letter-spacing:-.02em;line-height:1.2}
+.cred .tx em{font-style:normal;font-size:13px;font-weight:400;color:var(--mute)}
+.cred b{color:var(--acc)}
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin:-12px 0 28px}
+.flt button{font:500 14px "Inter Tight",sans-serif;border:.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 16px;height:40px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.flt button[aria-selected=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.card.hide{display:none}
+.card{margin:0;background:var(--card);border:.5px solid var(--line);border-radius:16px;overflow:hidden;cursor:zoom-in;display:block;width:100%;padding:0;text-align:left;font:inherit;color:inherit;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+.card:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 16px 40px rgba(62,44,35,.12)}
+.card:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.card img{width:100%;display:block;aspect-ratio:1.41;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.04)}
+.card div{padding:14px 16px 16px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.card b{color:var(--ink);font-weight:500;font-size:16px;letter-spacing:-.02em}
+.card span{font-size:13px;color:var(--mute);white-space:nowrap}
+</style>
+<section class="sec" id="proof">
+<div class="wrap">
+<h2 class="rv">Certificates</h2>
+<div class="flt rv" id="flt" role="tablist"></div>
+<div class="wall" id="wall"></div>
+<div class="more"><button id="mr" aria-expanded="false"></button></div>
+</div>
+</section>
+
+<style>
+.aw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.list{border-top:.5px solid var(--line)}
+.list div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:.5px solid var(--line);transition:padding .3s}
+.list div:hover{padding-left:8px}
+.list b{color:var(--ink);font-weight:500}
+.list span{color:var(--mute);font-size:14px;white-space:nowrap}
+.list small{display:block;color:var(--mute);font-size:13px}
+@media(max-width:760px){.aw{grid-template-columns:1fr}}
+</style>
+<section class="sec">
+<div class="wrap aw">
+<div><div class="lab rv">Recognition</div><h2 class="rv">Awards</h2><div class="list rv" id="awards"></div></div>
+<div><div class="lab rv">Toolkit</div><h2 class="rv">Skills</h2><div class="list rv" id="skills"></div></div>
+</div>
+</section>
+
+<style>
+#contact{background:var(--acc);color:var(--on);padding:clamp(64px,10vw,140px) 0 40px}
+#contact h2{color:var(--on);font-size:clamp(56px,12vw,180px);letter-spacing:-.07em;line-height:.88;margin:18px 0 40px}
+#contact .lab{color:var(--on);opacity:.75}
+
+.cl{display:flex;flex-wrap:wrap;gap:10px}
+.cl a{text-decoration:none;border:.5px solid color-mix(in srgb,var(--on) 45%,transparent);padding:12px 20px;border-radius:999px;font-size:15px;min-height:44px;display:inline-flex;align-items:center;transition:background .2s,color .2s}
+.cl a:hover{background:var(--on);color:var(--acc)}
+.ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:72px;padding-top:20px;border-top:.5px solid color-mix(in srgb,var(--on) 30%,transparent);font-size:13px;opacity:.8}
+</style>
+<footer id="contact">
+<div class="wrap">
+<div class="lab">Contact</div>
+<h2>Let's talk.</h2>
+<div class="cl">
+<a href="mailto:fatimatuznzahra@gmail.com">fatimatuznzahra@gmail.com</a>
+<a href="https://www.linkedin.com/in/fatimatuznzahra/">LinkedIn</a>
+<a href="https://fnzahra.medium.com">Medium</a>
+</div>
+<div class="ft"><span>Take Ctrl. Do IT.</span><span>Fatimatuz Zahra, Indonesia</span></div>
+</div>
+</footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(26,21,18,.86);display:none;align-items:center;justify-content:center;padding:24px;flex-direction:column;gap:14px}
+.lb.on{display:flex;animation:fd .25s}
+.lb img{max-width:min(1000px,100%);max-height:78vh;border-radius:12px;animation:zi .35s cubic-bezier(.2,.7,.2,1)}
+.lb p{color:#F3EBE1;margin:0;font-size:15px}
+.gt{display:flex;gap:8px}.gt:empty{display:none}
+.gt button{padding:0;width:72px;height:50px;border-radius:8px;overflow:hidden;border:2px solid transparent;opacity:.6;background:none}
+.gt button[aria-current=true]{border-color:#F3EBE1;opacity:1}
+.gt img{width:100%;height:100%;object-fit:cover;max-height:none;border-radius:0;animation:none}
+.card .ph2{position:absolute;top:10px;right:10px;background:var(--card);color:var(--ink);font-size:12px;padding:3px 9px;border-radius:999px}
+.card{position:relative}
+.lb nav{all:unset;display:flex;gap:10px}
+.lb button{background:#F3EBE1;color:#3E2C23;border:0;border-radius:999px;min-width:44px;height:44px;padding:0 18px;font:500 14px "Inter Tight",sans-serif;cursor:pointer}
+@keyframes fd{from{opacity:0}}@keyframes zi{from{transform:scale(.94);opacity:0}}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Certificate preview"><img alt=""><p></p><div class="gt" id="gt"></div><nav><button id="pv" aria-label="Previous">←</button><button id="cx">Close</button><button id="nx" aria-label="Next">→</button></nav></div>
+
+<script>
+{
+const stats=[["5","industries served"],["2","internships"],["20+","ERP modules"],["7","awards"]];
+const skills=["Requirement gathering","BRD","UAT","UML","BPMN","ERD","Business process mapping","Gap analysis","Software testing","Jira","Draw.io","Enterprise Architect"];
+const work=[
+{yr:"2026 to now",t:"Business Analyst",o:"PT Saka Pilar Teknologi",p:["F&B","Pharmacy retail","Pharma distribution","Construction consulting","Project procurement","Equipment rental"],k:[["5","industries"],["4","projects at once"],["20+","ERP modules"],["216","legacy pages mapped"],["194","features in gap analysis"],["360","permissions per role, 10 roles"],["12 to 34","POS features specced"],["30","page HTML prototype"]],g:["ERP","BRD","UAT","Access matrix","Auto-journal","HTML prototype","GitHub","Excel"]},
+{yr:"2025",t:"System Analyst & PM Intern",o:"Nusantara Tama",p:["Pawnshop","Contractor","Company profile","Healthcare","Regional revenue"],k:[["7+","systems designed"],["30+","features in PRDs"],["10+","planning sessions led"],["15+","ISO 9126 docs"]],g:["UML","PRD","ISO 9126","Project management","System testing"]},
+{yr:"2024",t:"IT System Analyst Intern",o:"SchoolTech Indonesia",p:["Internship management","School job placement"],k:[["Best","intern, System Analyst"],["14","features analysed"],["7","actors modeled"],["50+","developers"]],g:["BPMN","Use case","ERD","Activity diagram","Sequence diagram","Jira","ClickUp","Draw.io"]},
+{yr:"2024",t:"Machine Learning Cohort",o:"Bangkit Academy",img:"bangkit",p:["Health app"],k:[["Top 10%","distinction"],["Top 50","capstone showcase"],["Best","presenter, peer review"],["Lead","capstone team"]],g:["TensorFlow","Python","Regression","Transfer learning"]},
+{yr:"2024 to 2025",t:"Teaching Assistant",o:"AI Laboratory, Universitas Jember",img:"ta",k:[["100+","students"],["2","courses, AI and Data Mining"],["60+","webinar participants"],["16","lab assistants and lecturers"]],g:["Teaching","AI","Data mining","Public relations"]}];
+const org=[["2025","Head of Astanawidya","Led 55 members and 30 staff across 4 divisions. Delivered 16 programs and reached a top-5 faculty evaluation score.",["Public Relations, IAM Days 5.0"]],["2024","Finance","Managed financial data for 28 staff and 16 members. Mentored program treasurers on fund disbursement.",["Treasurer, IAM Days 4.0","Treasurer, Ring On 4.0: MSIB Edition","Master of Ceremonies, Beyond 4.0"]],["2023","R&D Staff","Ran scientific writing and research programs for members.",["Head of Event, Astana'Spring","Event Staff, Astana'Summer","Event Staff, R&D Masterclass","Treasurer, TOEFL Training 3.0"]]];
+const proof=[
+{i:"m_itfest",t:"Runner Up, Business Plan",y:"IT FEST 2025",c:"Awards",g:["m_itfest","itfest"]},
+{i:"bangkit",t:"Distinction Graduate",y:"Bangkit 2024",c:"Programs"},
+{i:"m_grand",t:"2nd Runner Up, Business Plan",y:"Grand Economics 2024",c:"Awards",g:["m_grand","grand"]},
+{i:"m_trophy",t:"Business Development of the Year",y:"Fasilkom Awarding Night 2024",c:"Awards"},
+{i:"head",t:"Head of Astanawidya",y:"2024/2025",c:"Roles"},
+{i:"agree",t:"Bronze, BMC Competition",y:"AGREETION 2024",c:"Awards"},
+{i:"isic",t:"Runner Up, Scientific Paper",y:"ISIC 2024",c:"Awards"},
+{i:"ta",t:"Teaching Assistant, AI Laboratory",y:"Universitas Jember 2024/2025",c:"Roles"},
+{i:"pmf",t:"Project Management Foundations",y:"LinkedIn Learning 2024",c:"Courses"},
+{i:"myskill",t:"Finding Product Market Fit",y:"MySkill 2024",c:"Courses"},
+{i:"sap",t:"SAP Analytics Cloud training",y:"ASEAN Data Science Explorers 2024",c:"Courses"},
+{i:"skilvul",t:"Algorithm & Data Structures with Python",y:"Skilvul 2024",c:"Courses"},
+{i:"dc_py",t:"Data Analysis with Python",y:"Dicoding 2024",c:"Courses"},
+{i:"dc_git",t:"Git and GitHub Basics",y:"Dicoding 2024",c:"Courses"},
+{i:"dc_logic",t:"Programming Logic 101",y:"Dicoding 2024",c:"Courses"},
+{i:"dc_dasar",t:"Programming Fundamentals",y:"Dicoding 2024",c:"Courses"},
+{i:"binar",t:"Data Science 101",y:"Binar 2024",c:"Courses"},
+{i:"kitalulus",t:"Webinar: careers in the game industry",y:"Kitalulus x Maen Yo! 2022",c:"Courses"},
+{i:"everest",t:"2nd Winner, Short Story",y:"EVEREST 2022",c:"Awards"},
+{i:"revou",t:"Intro to Data Analytics",y:"RevoU 2022",c:"Courses"}];
+const awards=[["Runner Up, National Business Plan","IT FEST, Universitas Brawijaya","2025"],["Business Development of the Year","Fasilkom Awarding Night, UNEJ","2024","https://www.instagram.com/astanawidya/p/DDgeIR8SYKb/"],["2nd Runner Up, National Business Plan","Grand Economics, President University","2024"],["Bronze Medal, International BMC","AGREETION, Universitas Brawijaya","2024"],["Runner Up, Scientific Paper","ISIC, Universitas Jember","2024","https://www.instagram.com/astanawidya/p/C6Xafzay4Ej/"],["Best Internship IT System Analyst","SchoolTech Indonesia","2024"],["Beasiswa Cendekia BAZNAS awardee","1 of 9 at Universitas Jember","2024","https://www.instagram.com/p/DO5Za7wEztO/"]];
+const $=s=>document.querySelector(s);
+$('#stats').innerHTML=stats.map(s=>`<div class="rv"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+const m=skills.map(s=>`<span>${s}</span>`).join('');$('#mq').innerHTML=m+m;
+$('#rows').innerHTML=work.map((w,k)=>`<div class="row rv" data-k="${k}" ${w.img?`data-img="img/${w.img}.jpg"`:''} tabindex="0" role="button" aria-expanded="false"><div class="top"><span class="yr">${w.yr}</span><h3>${w.t}</h3><span class="org">${w.o}</span><span class="pl" aria-hidden="true"></span></div><div class="bd"><div>${w.img?`<img class="th" src="img/${w.img}.jpg" alt="" loading="lazy">`:''}<div class="kg">${w.k.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>${w.p?`<div class="pj2"><span>Fields</span>${w.p.map(x=>`<b>${x}</b>`).join('')}</div>`:''}<div class="tags">${w.g.map(x=>`<span class="tag">${x}</span>`).join('')}</div></div></div></div>`).join('');
+const M='https://fnzahra.medium.com/',L='https://www.linkedin.com/in/fatimatuznzahra/recent-activity/all/';
+const tl=[
+["2026",[["Business Analyst at Saka ERP","ERP implementation, BRD, UAT, QA","",""],["Opening speaker, Sarasehan Astanawidya x LIMAS","#NulisAjaDulu, scientific writing community","https://www.instagram.com/ukmastanawidya/p/DYYjDwFE8VI/","Instagram"],["Graduated, Information Systems","Universitas Jember","",""]]],
+["2025",[["Head of UKM Astanawidya","55 members, 30 staff, 16 programs","",""],["Runner Up, IT FEST Business Plan","Universitas Brawijaya",L,"LinkedIn"],["System Analyst & PM Intern","Nusantara Tama, first on-site internship",L,"LinkedIn"],["Supporting team, GEMASTIK XVIII UX winner","National ICT competition","",""]]],
+["2024",[["Bangkit ML Distinction Graduate","Top 10%, capstone team lead",L,"LinkedIn"],["Finance, UKM Astanawidya","Managed the budget for 4 programs","",""],["Business Development of the Year","Fasilkom Awarding Night",M+"fasilkom-awarding-night-2024-619ac08caf81","Medium"],["Beasiswa Cendekia BAZNAS awardee","1 of 9 at Universitas Jember","https://www.instagram.com/p/DO5Za7wEztO/","Instagram"],["Best Internship IT System Analyst","SchoolTech Indonesia",L,"LinkedIn"],["2nd Runner Up, Grand Economics","National business plan",L,"LinkedIn"],["Bronze, AGREETION BMC","International competition","",""],["Runner Up, ISIC scientific paper","HIMASIF, Universitas Jember","https://www.instagram.com/astanawidya/p/C6Xafzay4Ej/","Instagram"]]],
+["2023",[["R&D Staff, UKM Astanawidya","Chaired Astana'Spring",'',""],["Public Relations Staff, PILMAPRES Fasilkom","BEM Fasilkom UNEJ","",""],["Secretariat Staff, BITS 2023","HIMASIF UNEJ","",""]]],
+["2022",[["Started Information Systems","Universitas Jember","",""],["2nd Winner, EVEREST short story","English Department Students Association","",""]]]];
+$('#tl').innerHTML=`<div class="rows">${tl.map(y=>`<div class="row tyr rv" tabindex="0" role="button" aria-expanded="false"><div class="top"><span class="yr">${y[0]}</span><h3>${y[1][0][0]}</h3><span class="org">${y[1].length} highlights</span><span class="pl" aria-hidden="true"></span></div><div class="bd"><div><div class="ty" style="border:0;padding:0 0 20px"><ul>${y[1].map(i=>`<li><p>${i[0]}<small>${i[1]}</small></p>${i[2]?`<a class="lk" href="${i[2]}" target="_blank" rel="noopener">${i[3]}</a>`:''}</li>`).join('')}</ul></div></div></div></div>`).join('')}</div>`;
+const cm=[["Public Relations Staff, PILMAPRES Fasilkom","BEM Fasilkom UNEJ","2023"],["Secretariat Staff, BITS 2023","HIMASIF UNEJ","2023"],["Event Staff, NIGHTCETAMY","ASCAVICTA","2022"]];
+$('#cm').innerHTML=cm.map(a=>`<div><b>${a[0]}<small>${a[1]}</small></b><span>${a[2]}</span></div>`).join('');
+const pj=[["2026","Kas Harian Basaraya","Daily cash and stock PWA for two family stores, with online sales recap, supplier data, and Google Sheets sync per store.",["Next.js","Supabase","Vercel","Google Sheets","PWA"]],["2026","KSMBJ cooperative app","Web app for a sharia savings and loan cooperative. Member savings, loans, profit sharing, journals, and annual reports.",["Requirement gathering","FSD","Role access","Accounting"]],["2026","KSL Chess","Tournament app for a chess club. Round robin, Swiss and knockout pairing, FIDE tie-breaks, club Elo, and a public results page.",["Node.js","TypeScript","Hono","Postgres","Vercel"]]];
+$('#pj').innerHTML=pj.map(x=>`<article class="pjc rv"><span>${x[0]}</span><h3>${x[1]}</h3><p>${x[2]}</p><div>${x[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('');
+$('#org').innerHTML=org.map(o=>`<div class="st"><span>${o[0]}</span><h3>${o[1]}</h3><p>${o[2]}</p>${o[3].length?`<ul class="cmt">${o[3].map(c=>`<li>${c}</li>`).join('')}</ul>`:''}</div>`).join('');
+$('#wall').innerHTML=proof.map((p,k)=>p.u?`<a class="card cred rv" data-k="${k}" data-c="${p.c}" href="${p.u}" target="_blank" rel="noopener"><span class="tx"><em>${p.y.split(',')[0]}</em>${p.t}</span><div><b>View credential</b><span>${p.y.split(', ')[1]||''}</span></div></a>`:`<button class="card rv" data-k="${k}" data-c="${p.c}"><img src="img/${p.i}.jpg" alt="${p.t}, ${p.y}" loading="lazy">${p.g?`<span class="ph2">${p.g.length} photos</span>`:''}<div><b>${p.t}</b><span>${p.y}</span></div></button>`).join('');
+$('#awards').innerHTML=awards.map(a=>`<div><b>${a[0]}<small>${a[1]}${a[3]?` <a class="lk" href="${a[3]}" target="_blank" rel="noopener">Instagram</a>`:''}</small></b><span>${a[2]}</span></div>`).join('');
+$('#skills').innerHTML=[["Analysis","BRD, PRD, gap analysis, process mapping"],["Modeling","UML, BPMN, ERD, use case"],["Quality","UAT, software testing, ISO 9126"],["Tools","GitHub, Excel, Google Sheets, HTML prototyping, PlantText, Draw.io, Jira, ClickUp, Enterprise Architect, Visual Paradigm"],["Productivity","Claude, Claude Code, Google Antigravity, Tactiq"],["Domain","ERP, POS, inventory, accounting, tax, HRIS"],["Build","Next.js, TypeScript, Node.js, Supabase, Postgres, Vercel"]].map(a=>`<div><b>${a[0]}<small>${a[1]}</small></b></div>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+const tog=r=>{const o=r.classList.toggle('open');r.setAttribute('aria-expanded',o)};
+document.querySelectorAll('.row').forEach(r=>{r.querySelector('.top').addEventListener('click',()=>tog(r));r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tog(r)}})});
+const pk=$('#peek'),pi=pk.querySelector('img');let tx=0,ty=0,cx=0,cy=0;
+document.querySelectorAll('.row[data-img]').forEach(r=>{r.addEventListener('mouseenter',()=>{pi.src=r.dataset.img;pk.classList.add('on')});r.addEventListener('mouseleave',()=>pk.classList.remove('on'))});
+addEventListener('mousemove',e=>{tx=e.clientX+170;ty=e.clientY});
+const loop=()=>{cx+=(tx-cx)*.15;cy+=(ty-cy)*.15;pk.style.left=cx+'px';pk.style.top=cy+'px';requestAnimationFrame(loop)};loop();
+const lb=$('#lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');let cur=0;
+const gt=$('#gt');const pic=f=>{li.src=`img/${f}.jpg`;gt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.f===f))};
+gt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pic(b.dataset.f)});
+const show=k=>{cur=(k+proof.length)%proof.length;const p=proof[cur];gt.innerHTML=(p.g||[]).map(f=>`<button data-f="${f}" aria-label="Show photo"><img src="img/${f}.jpg" alt=""></button>`).join('');pic(p.i);li.alt=p.t;lp.textContent=`${tr(p.t)}, ${p.y}`;li.style.animation='none';li.offsetHeight;li.style.animation=''};
+document.querySelectorAll('button.card,.hc').forEach(c=>c.addEventListener('click',()=>{show(+c.dataset.k);lb.classList.add('on');$('#cx').focus()}));
+const cats=['All',...new Set(proof.map(p=>p.c))];let vis=proof.map((p,k)=>k);
+$('#flt').innerHTML=cats.map(c=>`<button role="tab" aria-selected="${c==='All'}" data-c="${c}">${c} <span style="opacity:.6">${c==='All'?proof.length:proof.filter(p=>p.c===c).length}</span></button>`).join('');
+let curC='All',full=false;
+const cols=()=>{const w=$('#wall');return Math.max(1,getComputedStyle(w).gridTemplateColumns.split(' ').length)};
+const render=()=>{vis=[];let n=0;const lim=cols()*3;document.querySelectorAll('.card').forEach(el=>{const on=curC==='All'||el.dataset.c===curC;el.classList.toggle('hide',!on);if(on){if(!el.classList.contains('cred'))vis.push(+el.dataset.k);n++;el.classList.toggle('cut',!full&&n>lim);el.classList.add('in')}});const tot=vis.length;$('#mr').parentElement.style.display=tot>lim?'':'none';$('#mr').textContent=full?'Show less':`View all ${tot}`;$('#mr').setAttribute('aria-expanded',full)};
+$('#flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curC=b.dataset.c;full=false;$('#flt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-selected',x===b));render()});
+$('#mr').addEventListener('click',()=>{full=!full;render();if(!full)$('#proof').scrollIntoView()});
+addEventListener('resize',()=>render());render();
+const tr=v=>v;
+
+const close=()=>lb.classList.remove('on');
+$('#cx').addEventListener('click',close);const step=d=>{const i=vis.indexOf(cur);show(vis[(i+d+vis.length)%vis.length]??cur+d)};$('#nx').addEventListener('click',()=>step(1));$('#pv').addEventListener('click',()=>step(-1));
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+}
+</script>
+</body>
+</html>
