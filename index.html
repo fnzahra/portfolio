@@ -166,6 +166,10 @@ nav div a:hover{color:var(--ink)}
 .pjc p{margin:0}
 .pjc div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 @media(max-width:760px){.pj{grid-template-columns:1fr}}
+.pjc.cta{text-decoration:none;border-style:dashed;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}
+.pjc.cta:hover{border-color:var(--acc);transform:translateY(-2px)}
+.pjc.cta div{margin-top:auto}
+.tag.cta-b{color:var(--acc);border-color:var(--acc)}
 </style>
 <section class="sec" id="build" style="padding-top:0">
 <div class="wrap">
@@ -336,7 +340,7 @@ $('#tl').innerHTML=`<div class="rows">${tl.map(y=>`<div class="row tyr rv" tabin
 const cm=[["Public Relations Staff, PILMAPRES Fasilkom","BEM Fasilkom UNEJ","2023"],["Secretariat Staff, BITS 2023","HIMASIF UNEJ","2023"],["Event Staff, NIGHTCETAMY","ASCAVICTA","2022"]];
 $('#cm').innerHTML=cm.map(a=>`<div><b>${a[0]}<small>${a[1]}</small></b><span>${a[2]}</span></div>`).join('');
 const pj=[["2026","Kas Harian Basaraya","Daily cash and stock PWA for two family stores, with online sales recap, supplier data, and Google Sheets sync per store.",["Next.js","Supabase","Vercel","Google Sheets","PWA"]],["2026","KSMBJ cooperative app","Web app for a sharia savings and loan cooperative. Member savings, loans, profit sharing, journals, and annual reports.",["Requirement gathering","FSD","Role access","Accounting"]],["2026","KSL Chess","Tournament app for a chess club. Round robin, Swiss and knockout pairing, FIDE tie-breaks, club Elo, and a public results page.",["Node.js","TypeScript","Hono","Postgres","Vercel"]]];
-$('#pj').innerHTML=pj.map(x=>`<article class="pjc rv"><span>${x[0]}</span><h3>${x[1]}</h3><p>${x[2]}</p><div>${x[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('');
+$('#pj').innerHTML=pj.map(x=>`<article class="pjc rv"><span>${x[0]}</span><h3>${x[1]}</h3><p>${x[2]}</p><div>${x[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('')+`<a class="pjc cta rv" href="#contact"><span>Available</span><h3>Need a web app or system consulting?</h3><p>From process mapping and BRD to a working prototype or web app.</p><div><span class="tag cta-b">Contact me →</span></div></a>`;
 $('#org').innerHTML=org.map(o=>`<div class="st"><span>${o[0]}</span><h3>${o[1]}</h3><p>${o[2]}</p>${o[3].length?`<ul class="cmt">${o[3].map(c=>`<li>${c}</li>`).join('')}</ul>`:''}</div>`).join('');
 $('#wall').innerHTML=proof.map((p,k)=>p.u?`<a class="card cred rv" data-k="${k}" data-c="${p.c}" href="${p.u}" target="_blank" rel="noopener"><span class="tx"><em>${p.y.split(',')[0]}</em>${p.t}</span><div><b>View credential</b><span>${p.y.split(', ')[1]||''}</span></div></a>`:`<button class="card rv" data-k="${k}" data-c="${p.c}"><img src="img/${p.i}.jpg" alt="${p.t}, ${p.y}" loading="lazy">${p.g?`<span class="ph2">${p.g.length} photos</span>`:''}<div><b>${p.t}</b><span>${p.y}</span></div></button>`).join('');
 $('#awards').innerHTML=awards.map(a=>`<div><b>${a[0]}<small>${a[1]}${a[3]?` <a class="lk" href="${a[3]}" target="_blank" rel="noopener">Instagram</a>`:''}</small></b><span>${a[2]}</span></div>`).join('');
