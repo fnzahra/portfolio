@@ -46,6 +46,10 @@ nav div a:hover{color:var(--ink)}
 .sub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,4vw,48px);align-items:start;margin-top:clamp(24px,4vw,40px)}
 .slg{margin:0;font-size:clamp(24px,3vw,36px);font-weight:500;color:var(--ink);letter-spacing:-.04em;line-height:1.1}
 .hero p.role{margin:0;font-size:clamp(17px,1.7vw,20px);color:var(--body);max-width:46ch}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:15px;color:var(--ink)}
+.flow span{display:inline-flex;align-items:baseline;gap:7px;padding:7px 13px;border:.5px solid var(--line);border-radius:99px;background:var(--cream)}
+.flow em{font-style:normal;font-size:11px;color:var(--acc);font-weight:600}
+.flow i{font-style:normal;color:var(--mute);font-size:14px}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:.5px solid var(--line);margin-top:clamp(40px,6vw,64px)}
 .stats div{padding:20px 16px 0 0}
 .stats b{display:block;font-size:clamp(36px,4.6vw,60px);font-weight:500;color:var(--ink);letter-spacing:-.05em;line-height:1;white-space:nowrap}
@@ -56,7 +60,7 @@ nav div a:hover{color:var(--ink)}
 <div class="wrap">
 <div class="who rv"><img src="img/me.jpg" alt="Portrait of Fatimatuz Zahra" width="72" height="72"><div><b>IT Business Analyst</b><span>ERP, System Analysis, QA</span></div></div>
 <h1 class="rv">Fatimatuz <span>Zahra</span></h1>
-<div class="sub rv"><p class="slg">Take Ctrl. Do IT.</p><p class="role">I bridge business and development. Clients explain how they work, I make sure the system does exactly that.</p></div>
+<div class="sub rv"><p class="slg">Take Ctrl. Do IT.</p><div class="flow" aria-label="How I work"><span><em>01</em>Client needs</span><i aria-hidden="true">→</i><span><em>02</em>BRD &amp; specs</span><i aria-hidden="true">→</i><span><em>03</em>UAT &amp; live system</span></div></div>
 <div class="stats" id="stats"></div>
 </div>
 </header>
@@ -106,10 +110,7 @@ nav div a:hover{color:var(--ink)}
 .row .tags{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 26px 126px}
 .tag{font-size:12px;background:var(--cream);color:var(--acc);padding:4px 10px;border-radius:999px}
 .row .th{display:none}
-.peek{position:fixed;left:0;top:0;width:300px;aspect-ratio:1.41;border-radius:14px;overflow:hidden;pointer-events:none;z-index:30;opacity:0;transform:translate(-50%,-50%) scale(.85) rotate(-3deg);transition:opacity .25s,transform .35s cubic-bezier(.2,.7,.2,1);box-shadow:0 20px 50px rgba(62,44,35,.18)}
-.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}
-.peek img{width:100%;height:100%;object-fit:cover;display:block}
-@media(hover:none),(max-width:760px){.peek{display:none}.row .th{display:block;width:calc(100% - 0px);border-radius:12px;margin:0 0 20px;max-height:220px;object-fit:cover}}
+@media(hover:none),(max-width:760px){.row .th{display:block;width:calc(100% - 0px);border-radius:12px;margin:0 0 20px;max-height:220px;object-fit:cover}}
 @media(max-width:760px){.row .top{grid-template-columns:minmax(0,1fr) 28px;row-gap:2px}.row .yr{grid-column:1;order:-1}.row .org{grid-column:1}.row .pl{grid-row:1/4;grid-column:2}.row ul,.row .tags{padding-left:0}}
 </style>
 <section class="sec" id="work">
@@ -119,7 +120,6 @@ nav div a:hover{color:var(--ink)}
 <div class="rows" id="rows"></div>
 </div>
 </section>
-<div class="peek" id="peek"><img alt=""></div>
 
 <style>
 .og{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
@@ -345,10 +345,6 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
 const tog=r=>{const o=r.classList.toggle('open');r.setAttribute('aria-expanded',o)};
 document.querySelectorAll('.row').forEach(r=>{r.querySelector('.top').addEventListener('click',e=>{if(!e.target.closest('a'))tog(r)});r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tog(r)}})});
-const pk=$('#peek'),pi=pk.querySelector('img');let tx=0,ty=0,cx=0,cy=0;
-document.querySelectorAll('.row[data-img]').forEach(r=>{r.addEventListener('mouseenter',()=>{pi.src=r.dataset.img;pk.classList.add('on')});r.addEventListener('mouseleave',()=>pk.classList.remove('on'))});
-addEventListener('mousemove',e=>{tx=e.clientX+170;ty=e.clientY});
-const loop=()=>{cx+=(tx-cx)*.15;cy+=(ty-cy)*.15;pk.style.left=cx+'px';pk.style.top=cy+'px';requestAnimationFrame(loop)};loop();
 const lb=$('#lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');let cur=0;
 const gt=$('#gt');const pic=f=>{li.src=`img/${f}.jpg`;gt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.f===f))};
 gt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pic(b.dataset.f)});
