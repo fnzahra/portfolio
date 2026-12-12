@@ -82,6 +82,8 @@ nav div a:hover{color:var(--ink)}
 .row .yr{font-size:14px;color:var(--mute)}
 .row h3{font-size:clamp(22px,2.8vw,36px);letter-spacing:-.04em}
 .row .org{font-size:15px;color:var(--mute)}
+.row .org-lk{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;transition:color .2s,text-decoration-color .2s}
+.row .org-lk:hover{color:var(--acc);text-decoration-color:var(--acc)}
 .row .pl{width:28px;height:28px;border-radius:50%;border:.5px solid var(--line);position:relative;transition:transform .35s,background .2s}
 .row .pl::before,.row .pl::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%)}
 .row .pl::after{transform:translate(-50%,-50%) rotate(90deg)}
@@ -261,8 +263,9 @@ nav div a:hover{color:var(--ink)}
 <h2>Let's talk.</h2>
 <div class="cl">
 <a href="mailto:fatimatuznzahra@gmail.com">fatimatuznzahra@gmail.com</a>
-<a href="https://www.linkedin.com/in/fatimatuznzahra/">LinkedIn</a>
-<a href="https://fnzahra.medium.com">Medium</a>
+<a href="https://wa.me/6287817828280" target="_blank" rel="noopener">WhatsApp</a>
+<a href="https://www.linkedin.com/in/fatimatuznzahra/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://fnzahra.medium.com" target="_blank" rel="noopener">Medium</a>
 </div>
 <div class="ft"><span>Take Ctrl. Do IT.</span><span>Fatimatuz Zahra, Indonesia</span></div>
 </div>
@@ -290,11 +293,11 @@ nav div a:hover{color:var(--ink)}
 const stats=[["5","industries served"],["2","internships"],["20+","ERP modules"],["7","awards"]];
 const skills=["Requirement gathering","BRD","UAT","UML","BPMN","ERD","Business process mapping","Gap analysis","Software testing","Jira","Draw.io","Enterprise Architect"];
 const work=[
-{yr:"2026 to now",t:"Business Analyst",o:"PT Saka Pilar Teknologi",p:["F&B","Pharmacy retail","Pharma distribution","Construction consulting","Project procurement","Equipment rental"],k:[["5","industries"],["4","projects at once"],["20+","ERP modules"],["216","legacy pages mapped"],["194","features in gap analysis"],["360","permissions per role, 10 roles"],["12 to 34","POS features specced"],["30","page HTML prototype"]],g:["ERP","BRD","UAT","Access matrix","Auto-journal","HTML prototype","GitHub","Excel"]},
-{yr:"2025",t:"System Analyst & PM Intern",o:"Nusantara Tama",p:["Pawnshop","Contractor","Company profile","Healthcare","Regional revenue"],k:[["7+","systems designed"],["30+","features in PRDs"],["10+","planning sessions led"],["15+","ISO 9126 docs"]],g:["UML","PRD","ISO 9126","Project management","System testing"]},
-{yr:"2024",t:"IT System Analyst Intern",o:"SchoolTech Indonesia",p:["Internship management","School job placement"],k:[["Best","intern, System Analyst"],["14","features analysed"],["7","actors modeled"],["50+","developers"]],g:["BPMN","Use case","ERD","Activity diagram","Sequence diagram","Jira","ClickUp","Draw.io"]},
-{yr:"2024",t:"Machine Learning Cohort",o:"Bangkit Academy",img:"bangkit",p:["Health app"],k:[["Top 10%","distinction"],["Top 50","capstone showcase"],["Best","presenter, peer review"],["Lead","capstone team"]],g:["TensorFlow","Python","Regression","Transfer learning"]},
-{yr:"2024 to 2025",t:"Teaching Assistant",o:"AI Laboratory, Universitas Jember",img:"ta",k:[["100+","students"],["2","courses, AI and Data Mining"],["60+","webinar participants"],["16","lab assistants and lecturers"]],g:["Teaching","AI","Data mining","Public relations"]}];
+{yr:"2026 to now",t:"Business Analyst",o:"PT Saka Pilar Teknologi",u:"https://www.saka-erp.id/",p:["F&B","Pharmacy retail","Pharma distribution","Construction consulting","Project procurement","Equipment rental"],k:[["5","industries"],["4","projects at once"],["20+","ERP modules"],["216","legacy pages mapped"],["194","features in gap analysis"],["360","permissions per role, 10 roles"],["12 to 34","POS features specced"],["30","page HTML prototype"]],g:["ERP","BRD","UAT","Access matrix","Auto-journal","HTML prototype","GitHub","Excel"]},
+{yr:"2025",t:"System Analyst & PM Intern",o:"Nusantara Tama",u:"https://nusantaratama.com/",p:["Pawnshop","Contractor","Company profile","Healthcare","Regional revenue"],k:[["7+","systems designed"],["30+","features in PRDs"],["10+","planning sessions led"],["15+","ISO 9126 docs"]],g:["UML","PRD","ISO 9126","Project management","System testing"]},
+{yr:"2024",t:"IT System Analyst Intern",o:"SchoolTech Indonesia",u:"https://schooltech.id/",p:["Internship management","School job placement"],k:[["Best","intern, System Analyst"],["14","features analysed"],["7","actors modeled"],["50+","developers"]],g:["BPMN","Use case","ERD","Activity diagram","Sequence diagram","Jira","ClickUp","Draw.io"]},
+{yr:"2024",t:"Machine Learning Cohort",o:"Bangkit Academy",u:"https://www.linkedin.com/company/bangkit-academy/",img:"bangkit",p:["Health app"],k:[["Top 10%","distinction"],["Top 50","capstone showcase"],["Best","presenter, peer review"],["Lead","capstone team"]],g:["TensorFlow","Python","Regression","Transfer learning"]},
+{yr:"2024 to 2025",t:"Teaching Assistant",o:"AI Laboratory, Universitas Jember",u:"https://ilkom.unej.ac.id/",img:"ta",k:[["100+","students"],["2","courses, AI and Data Mining"],["60+","webinar participants"],["16","lab assistants and lecturers"]],g:["Teaching","AI","Data mining","Public relations"]}];
 const org=[["2025","Head of Astanawidya","Led 55 members and 30 staff across 4 divisions. Delivered 16 programs and reached a top-5 faculty evaluation score.",["Public Relations, IAM Days 5.0"]],["2024","Finance","Managed financial data for 28 staff and 16 members. Mentored program treasurers on fund disbursement.",["Treasurer, IAM Days 4.0","Treasurer, Ring On 4.0: MSIB Edition","Master of Ceremonies, Beyond 4.0"]],["2023","R&D Staff","Ran scientific writing and research programs for members.",["Head of Event, Astana'Spring","Event Staff, Astana'Summer","Event Staff, R&D Masterclass","Treasurer, TOEFL Training 3.0"]]];
 const proof=[
 {i:"m_itfest",t:"Runner Up, Business Plan",y:"IT FEST 2025",c:"Awards",g:["m_itfest","itfest"]},
@@ -321,10 +324,10 @@ const awards=[["Runner Up, National Business Plan","IT FEST, Universitas Brawija
 const $=s=>document.querySelector(s);
 $('#stats').innerHTML=stats.map(s=>`<div class="rv"><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
 const m=skills.map(s=>`<span>${s}</span>`).join('');$('#mq').innerHTML=m+m;
-$('#rows').innerHTML=work.map((w,k)=>`<div class="row rv" data-k="${k}" ${w.img?`data-img="img/${w.img}.jpg"`:''} tabindex="0" role="button" aria-expanded="false"><div class="top"><span class="yr">${w.yr}</span><h3>${w.t}</h3><span class="org">${w.o}</span><span class="pl" aria-hidden="true"></span></div><div class="bd"><div>${w.img?`<img class="th" src="img/${w.img}.jpg" alt="" loading="lazy">`:''}<div class="kg">${w.k.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>${w.p?`<div class="pj2"><span>Fields</span>${w.p.map(x=>`<b>${x}</b>`).join('')}</div>`:''}<div class="tags">${w.g.map(x=>`<span class="tag">${x}</span>`).join('')}</div></div></div></div>`).join('');
+$('#rows').innerHTML=work.map((w,k)=>`<div class="row rv" data-k="${k}" ${w.img?`data-img="img/${w.img}.jpg"`:''} tabindex="0" role="button" aria-expanded="false"><div class="top"><span class="yr">${w.yr}</span><h3>${w.t}</h3><span class="org">${w.u?`<a class="org-lk" href="${w.u}" target="_blank" rel="noopener">${w.o}</a>`:w.o}</span><span class="pl" aria-hidden="true"></span></div><div class="bd"><div>${w.img?`<img class="th" src="img/${w.img}.jpg" alt="" loading="lazy">`:''}<div class="kg">${w.k.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>${w.p?`<div class="pj2"><span>Fields</span>${w.p.map(x=>`<b>${x}</b>`).join('')}</div>`:''}<div class="tags">${w.g.map(x=>`<span class="tag">${x}</span>`).join('')}</div></div></div></div>`).join('');
 const M='https://fnzahra.medium.com/',L='https://www.linkedin.com/in/fatimatuznzahra/recent-activity/all/';
 const tl=[
-["2026",[["Business Analyst at Saka ERP","ERP implementation, BRD, UAT, QA","",""],["Opening speaker, Sarasehan Astanawidya x LIMAS","#NulisAjaDulu, scientific writing community","https://www.instagram.com/ukmastanawidya/p/DYYjDwFE8VI/","Instagram"],["Graduated, Information Systems","Universitas Jember","",""]]],
+["2026",[["Business Analyst at Saka ERP","ERP implementation, BRD, UAT, QA","https://www.saka-erp.id/","saka-erp.id"],["Opening speaker, Sarasehan Astanawidya x LIMAS","#NulisAjaDulu, scientific writing community","https://www.instagram.com/ukmastanawidya/p/DYYjDwFE8VI/","Instagram"],["Graduated, Information Systems","Universitas Jember","",""]]],
 ["2025",[["Head of UKM Astanawidya","55 members, 30 staff, 16 programs","",""],["Runner Up, IT FEST Business Plan","Universitas Brawijaya",L,"LinkedIn"],["System Analyst & PM Intern","Nusantara Tama, first on-site internship",L,"LinkedIn"],["Supporting team, GEMASTIK XVIII UX winner","National ICT competition","",""]]],
 ["2024",[["Bangkit ML Distinction Graduate","Top 10%, capstone team lead",L,"LinkedIn"],["Finance, UKM Astanawidya","Managed the budget for 4 programs","",""],["Business Development of the Year","Fasilkom Awarding Night",M+"fasilkom-awarding-night-2024-619ac08caf81","Medium"],["Beasiswa Cendekia BAZNAS awardee","1 of 9 at Universitas Jember","https://www.instagram.com/p/DO5Za7wEztO/","Instagram"],["Best Internship IT System Analyst","SchoolTech Indonesia",L,"LinkedIn"],["2nd Runner Up, Grand Economics","National business plan",L,"LinkedIn"],["Bronze, AGREETION BMC","International competition","",""],["Runner Up, ISIC scientific paper","HIMASIF, Universitas Jember","https://www.instagram.com/astanawidya/p/C6Xafzay4Ej/","Instagram"]]],
 ["2023",[["R&D Staff, UKM Astanawidya","Chaired Astana'Spring",'',""],["Public Relations Staff, PILMAPRES Fasilkom","BEM Fasilkom UNEJ","",""],["Secretariat Staff, BITS 2023","HIMASIF UNEJ","",""]]],
@@ -341,7 +344,7 @@ $('#skills').innerHTML=[["Analysis","BRD, PRD, gap analysis, process mapping"],[
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
 const tog=r=>{const o=r.classList.toggle('open');r.setAttribute('aria-expanded',o)};
-document.querySelectorAll('.row').forEach(r=>{r.querySelector('.top').addEventListener('click',()=>tog(r));r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tog(r)}})});
+document.querySelectorAll('.row').forEach(r=>{r.querySelector('.top').addEventListener('click',e=>{if(!e.target.closest('a'))tog(r)});r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tog(r)}})});
 const pk=$('#peek'),pi=pk.querySelector('img');let tx=0,ty=0,cx=0,cy=0;
 document.querySelectorAll('.row[data-img]').forEach(r=>{r.addEventListener('mouseenter',()=>{pi.src=r.dataset.img;pk.classList.add('on')});r.addEventListener('mouseleave',()=>pk.classList.remove('on'))});
 addEventListener('mousemove',e=>{tx=e.clientX+170;ty=e.clientY});
