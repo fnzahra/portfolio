@@ -18,7 +18,7 @@ h1,h2,h3{color:var(--ink);font-weight:500;margin:0;letter-spacing:-.04em;line-he
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
 .lab{font-size:14px;color:var(--mute)}
-.rv{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .22s cubic-bezier(.22,1,.36,1),transform .22s cubic-bezier(.22,1,.36,1)}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
@@ -82,7 +82,8 @@ nav div a:hover{color:var(--ink)}
 .sec h2{font-size:clamp(44px,7vw,96px);letter-spacing:-.06em;margin:14px 0 clamp(28px,4vw,48px)}
 .rows{border-top:.5px solid var(--line)}
 .row{border-bottom:.5px solid var(--line)}.row .top{cursor:pointer}
-.row .top{display:grid;grid-template-columns:110px minmax(0,1.4fr) minmax(0,1fr) 28px;gap:16px;align-items:center;padding:22px 0;transition:padding .35s cubic-bezier(.2,.7,.2,1)}
+.stats b,.kg b,.yr{font-variant-numeric:tabular-nums}
+.row .top{display:grid;grid-template-columns:110px minmax(0,1.4fr) minmax(0,1fr) 28px;gap:16px;align-items:center;padding:22px 0;transition:padding .2s cubic-bezier(.22,1,.36,1)}
 .row:hover .top{padding-left:10px}
 .row.org ul{padding:0}
 .row .yr{font-size:14px;color:var(--mute)}
@@ -224,10 +225,10 @@ nav div a:hover{color:var(--ink)}
 .flt button{font:500 14px "Inter Tight",sans-serif;border:.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 16px;height:40px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
 .flt button[aria-selected=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
 .card.hide{display:none}
-.card{margin:0;background:var(--card);border:.5px solid var(--line);border-radius:16px;overflow:hidden;cursor:zoom-in;display:flex;flex-direction:column;width:100%;padding:0;text-align:left;font:inherit;color:inherit;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+.card{margin:0;background:var(--card);border:.5px solid var(--line);border-radius:16px;overflow:hidden;cursor:zoom-in;display:flex;flex-direction:column;width:100%;padding:0;text-align:left;font:inherit;color:inherit;transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s}
 .card:hover{transform:translateY(-4px) rotate(-.6deg);box-shadow:0 16px 40px rgba(62,44,35,.12)}
 .card:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.card img{width:100%;display:block;aspect-ratio:1.41;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card img{width:100%;display:block;aspect-ratio:1.41;object-fit:cover;transition:transform .22s cubic-bezier(.22,1,.36,1)}
 .card:hover img{transform:scale(1.04)}
 .card div{padding:14px 16px 16px;display:flex;flex-direction:column;justify-content:space-between;gap:4px;flex:1}
 .card b{color:var(--ink);font-weight:500;font-size:16px;letter-spacing:-.02em;line-height:1.25}
@@ -310,7 +311,7 @@ const work=[
 {yr:"2024",t:"IT System Analyst Intern",o:"SchoolTech Indonesia",u:"https://schooltech.id/",p:["Internship management","School job placement"],k:[["Best","intern, System Analyst"],["14","features analysed"],["7","actors modeled"],["50+","developers"]],g:["BPMN","Use case","ERD","Activity diagram","Sequence diagram","Jira","ClickUp","Draw.io"]},
 {yr:"2024",t:"Machine Learning Cohort",o:"Bangkit Academy",u:"https://www.linkedin.com/company/bangkit-academy/",img:"bangkit",p:["Health app"],k:[["Top 10%","distinction"],["Top 50","capstone showcase"],["Best","presenter, peer review"],["Lead","capstone team"]],g:["TensorFlow","Python","Regression","Transfer learning"]},
 {yr:"2024 to 2025",t:"Teaching Assistant",o:"AI Laboratory, Universitas Jember",u:"https://ilkom.unej.ac.id/",img:"ta",k:[["100+","students"],["2","courses, AI and Data Mining"],["60+","webinar participants"],["16","lab assistants and lecturers"]],g:["Teaching","AI","Data mining","Public relations"]}];
-const org=[["2025","Head of Astanawidya","Led 55 members and 30 staff across 4 divisions. Delivered 16 programs and reached a top-5 faculty evaluation score.",["Public Relations, IAM Days 5.0"]],["2024","Finance","Managed financial data for 28 staff and 16 members. Mentored program treasurers on fund disbursement.",["Treasurer, IAM Days 4.0","Treasurer, Ring On 4.0: MSIB Edition","Master of Ceremonies, Beyond 4.0"]],["2023","R&D Staff","Ran scientific writing and research programs for members.",["Head of Event, Astana'Spring","Event Staff, Astana'Summer","Event Staff, R&D Masterclass","Treasurer, TOEFL Training 3.0"]]];
+const org=[["2025","Head of Astanawidya","55 members, 30 staff, 4 divisions, 16 programs, top-5 faculty score.",["Public Relations, IAM Days 5.0"]],["2024","Finance","Financial records for 28 staff & 16 members; fund disbursement mentoring.",["Treasurer, IAM Days 4.0","Treasurer, Ring On 4.0: MSIB Edition","Master of Ceremonies, Beyond 4.0"]],["2023","R&D Staff","Scientific writing & research programs for members.",["Head of Event, Astana'Spring","Event Staff, Astana'Summer","Event Staff, R&D Masterclass","Treasurer, TOEFL Training 3.0"]]];
 const proof=[
 {i:"m_itfest",t:"Runner Up, Business Plan",y:"IT FEST 2025",c:"Awards",g:["m_itfest","itfest"]},
 {i:"bangkit",t:"Distinction Graduate",y:"Bangkit 2024",c:"Programs"},
@@ -347,8 +348,8 @@ const tl=[
 $('#tl').innerHTML=`<div class="rows">${tl.map(y=>`<div class="row tyr rv" tabindex="0" role="button" aria-expanded="false"><div class="top"><span class="yr">${y[0]}</span><h3>${y[1][0][0]}</h3><span class="org">${y[1].length} highlights</span><span class="pl" aria-hidden="true"></span></div><div class="bd"><div><div class="ty" style="border:0;padding:0 0 20px"><ul>${y[1].map(i=>`<li><p>${i[0]}<small>${i[1]}</small></p>${i[2]?`<a class="lk" href="${i[2]}" target="_blank" rel="noopener">${i[3]}</a>`:''}</li>`).join('')}</ul></div></div></div></div>`).join('')}</div>`;
 const cm=[["Public Relations Staff, PILMAPRES Fasilkom","BEM Fasilkom UNEJ","2023"],["Secretariat Staff, BITS 2023","HIMASIF UNEJ","2023"],["Event Staff, NIGHTCETAMY","ASCAVICTA","2022"]];
 $('#cm').innerHTML=cm.map(a=>`<div><b>${a[0]}<small>${a[1]}</small></b><span>${a[2]}</span></div>`).join('');
-const pj=[["2026","Kas Harian Basaraya","Daily cash and stock PWA for two family stores, with online sales recap, supplier data, and Google Sheets sync per store.",["Next.js","Supabase","Vercel","Google Sheets","PWA"]],["2026","KSMBJ cooperative app","Web app for a sharia savings and loan cooperative. Member savings, loans, profit sharing, journals, and annual reports.",["Requirement gathering","FSD","Role access","Accounting"]],["2026","KSL Chess","Tournament app for a chess club. Round robin, Swiss and knockout pairing, FIDE tie-breaks, club Elo, and a public results page.",["Node.js","TypeScript","Hono","Postgres","Vercel"]]];
-$('#pj').innerHTML=pj.map(x=>`<article class="pjc rv"><span>${x[0]}</span><h3>${x[1]}</h3><p>${x[2]}</p><div>${x[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('')+`<a class="pjc cta rv" href="#contact"><span>Available</span><h3>Need a web app or system consulting?</h3><p>From process mapping and BRD to a working prototype or web app.</p><div><span class="tag cta-b">Contact me →</span></div></a><a class="pjc wide rv" href="https://www.linkedin.com/in/fatimatuznzahra/details/projects/" target="_blank" rel="noopener"><div style="display:grid;gap:6px;margin:0;flex:1"><span>2022–2025</span><h3>Projects while in college</h3><p>Academic, organization, and competition projects built during Information Systems at Universitas Jember.</p></div><div><span class="tag">View on LinkedIn ↗</span></div></a>`;
+const pj=[["2026","Kas Harian Basaraya","Daily cash & stock PWA for 2 family stores with Google Sheets sync.",["Next.js","Supabase","Vercel","Google Sheets","PWA"]],["2026","KSMBJ cooperative app","Sharia cooperative web app: savings, loans, profit sharing, journals, annual reports.",["Requirement gathering","FSD","Role access","Accounting"]],["2026","KSL Chess","Chess club tournament app: Round robin, Swiss, knockout, FIDE tie-breaks, club Elo.",["Node.js","TypeScript","Hono","Postgres","Vercel"]]];
+$('#pj').innerHTML=pj.map(x=>`<article class="pjc rv"><span>${x[0]}</span><h3>${x[1]}</h3><p>${x[2]}</p><div>${x[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('')+`<a class="pjc cta rv" href="#contact"><span>Available</span><h3>Need a web app or system consulting?</h3><p>Process mapping and BRD to working prototype or web app.</p><div><span class="tag cta-b">Contact me →</span></div></a><a class="pjc wide rv" href="https://www.linkedin.com/in/fatimatuznzahra/details/projects/" target="_blank" rel="noopener"><div style="display:grid;gap:6px;margin:0;flex:1"><span>2022 to 2025</span><h3>Projects while in college</h3><p>Academic, organization, and competition projects during Information Systems at UNEJ.</p></div><div><span class="tag">View on LinkedIn ↗</span></div></a>`;
 $('#org').innerHTML=org.map(o=>`<div class="st"><span>${o[0]}</span><h3>${o[1]}</h3><p>${o[2]}</p>${o[3].length?`<ul class="cmt">${o[3].map(c=>`<li>${c}</li>`).join('')}</ul>`:''}</div>`).join('');
 $('#wall').innerHTML=proof.map((p,k)=>p.u?`<a class="card cred rv" data-k="${k}" data-c="${p.c}" href="${p.u}" target="_blank" rel="noopener"><span class="tx"><em>${p.y.split(',')[0]}</em>${p.t}</span><div><b>View credential</b><span>${p.y.split(', ')[1]||''}</span></div></a>`:`<button class="card rv" data-k="${k}" data-c="${p.c}"><img src="img/${p.i}.jpg" alt="${p.t}, ${p.y}" loading="lazy">${p.g?`<span class="ph2">${p.g.length} photos</span>`:''}<div><b>${p.t}</b><span>${p.y}</span></div></button>`).join('');
 $('#awards').innerHTML=awards.map(a=>`<div><b>${a[0]}<small>${a[1]}${a[3]?` <a class="lk" href="${a[3]}" target="_blank" rel="noopener">Instagram</a>`:''}</small></b><span>${a[2]}</span></div>`).join('');
